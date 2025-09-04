@@ -1,0 +1,15 @@
+# Scala and Java
+.scala-build
+.metals
+.bsp
+.mcp.json
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
